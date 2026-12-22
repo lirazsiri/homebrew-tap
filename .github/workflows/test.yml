@@ -1,0 +1,21 @@
+name: Test Homebrew installation
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15, ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@adc387859055a3361ce97cd8b835d79563269a3f
+        with:
+          stable: true
+      - name: Install and test both commands
+        run: |
+          brew install lirazsiri/tap/libresbx
+          brew test lirazsiri/tap/libresbx
+          sbx --help
+          brew uninstall lirazsiri/tap/libresbx

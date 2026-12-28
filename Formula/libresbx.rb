@@ -1,7 +1,7 @@
 class Libresbx < Formula
   desc "Run coding agents and commands in isolated microVMs"
   homepage "https://github.com/lirazsiri/libresbx"
-  version "1.2.0"
+  version "1.2.1"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -13,18 +13,18 @@ class Libresbx < Formula
     depends_on arch: :arm64
     depends_on macos: :sonoma
 
-    url "https://github.com/lirazsiri/libresbx/releases/download/v1.2.0/libresbx-1.2.0-aarch64-apple-darwin.tar.gz"
-    sha256 "a9df92be8e81446cea1155b7a24234293b6af48871b91e1bdaed591eabcac837"
+    url "https://github.com/lirazsiri/libresbx/releases/download/v1.2.1/libresbx-1.2.1-aarch64-apple-darwin.tar.gz"
+    sha256 "2d2ce71aca39da1c5a1dd7d986f28b3d63a3a82485e43892ebe0230ad148163f"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lirazsiri/libresbx/releases/download/v1.2.0/libresbx-1.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8a224edb3abb7563e1c239777c905da76bdc24aa83850af59227986c30ba0046"
+      url "https://github.com/lirazsiri/libresbx/releases/download/v1.2.1/libresbx-1.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0f045f69968db42e080742c1def9076b694b6b7ff63a082c3716c6e74980e9f1"
     end
     on_intel do
-      url "https://github.com/lirazsiri/libresbx/releases/download/v1.2.0/libresbx-1.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fe3bcb28c28079305a9fe50ec2717dd7342e0af19e13347431a168ddbd908791"
+      url "https://github.com/lirazsiri/libresbx/releases/download/v1.2.1/libresbx-1.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b13aa29d0bfb2dc5280191a43277901325b4910d007cdb48dc3797454719fda3"
     end
   end
 
